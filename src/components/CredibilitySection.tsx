@@ -30,7 +30,7 @@ const CredibilitySection = () => {
     items: ["PhD in Computer Science (AI/ML focus)", "MSBAi, NYU Stern School of Business"]
   }, {
     type: "Experience",
-    items: ["3x startup founder in AI space", "Former ML researcher at Rutgers University", "Advised Fortune 500 companies on AI strategy"]
+    items: ["AI Engineer at Obin AI (Dec 2026 – Present), building AI agents for financial institutions", "3x startup founder in AI space", "Former ML researcher at Rutgers University", "Advised Fortune 500 companies on AI strategy"]
   }, {
     type: "Focus Areas",
     items: ["Large Language Models & AI Agents", "Knowledge Graphs & RAG Systems", "AI Product Strategy & GTM", "Technical Due Diligence"]

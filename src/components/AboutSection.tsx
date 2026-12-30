@@ -26,6 +26,12 @@ const AboutSection = () => {
       description: "Launched independent consulting practice, helping enterprises navigate the rapidly evolving AI landscape.",
       icon: Briefcase,
     },
+    {
+      year: "2026",
+      title: "AI Engineer at Obin AI",
+      description: "Joined Obin AI full-time in December 2026 in New York, building AI agents for financial institutions.",
+      icon: Briefcase,
+    },
   ];
 
   return (
