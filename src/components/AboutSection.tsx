@@ -5,7 +5,7 @@ const AboutSection = () => {
     {
       year: "2012",
       title: "PhD Research Begins",
-      description: "Started doctoral research in machine learning and natural language processing at a top CS program.",
+      description: "Started doctoral research in machine learning and natural language processing at Rutgers University's Electrical and Computer Engineering program.",
       icon: GraduationCap,
     },
     {

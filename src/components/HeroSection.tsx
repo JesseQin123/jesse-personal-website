@@ -62,7 +62,7 @@ const HeroSection = () => {
               ref={descriptionRef}
               className="text-base text-foreground/80 mb-8 max-w-xl leading-relaxed border-l-2 border-primary pl-4"
             >
-              <strong>Rutgers</strong> <strong>CS PhD</strong> backed by <strong>NYU Stern MSBAi</strong>. Bridging AI research with real-world execution at 3 startups.
+              <strong>Rutgers</strong> <strong>ECE PhD</strong> backed by <strong>NYU Stern MSBAi</strong>. Bridging AI research with real-world execution at 3 startups.
               Analyzed 1,000+ AI companies. I've seen what works—and what doesn't.
             </p>
 
@@ -108,7 +108,7 @@ const HeroSection = () => {
               >
                 <p className="text-xs text-muted-foreground mb-1">Dr. Jesse Qin</p>
                 <p className="font-semibold text-sm">AI Engineer, Obin AI</p>
-                <p className="font-semibold text-sm">PhD, Computer Science</p>
+                <p className="font-semibold text-sm">PhD, Electrical and Computer Engineering</p>
                 <p className="text-sm text-muted-foreground">NYU Stern MSBAi</p>
               </div>
             </div>

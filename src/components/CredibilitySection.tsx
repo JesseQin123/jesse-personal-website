@@ -27,7 +27,7 @@ const CredibilitySection = () => {
 
   const credentials = [{
     type: "Education",
-    items: ["PhD in Computer Science (AI/ML focus)", "MSBAi, NYU Stern School of Business"]
+    items: ["PhD in Electrical and Computer Engineering, Rutgers University (AI/ML focus)", "MSBAi, NYU Stern School of Business"]
   }, {
     type: "Experience",
     items: ["AI Engineer at Obin AI (Dec 2026 – Present), building AI agents for financial institutions", "3x startup founder in AI space", "Former ML researcher at Rutgers University", "Advised Fortune 500 companies on AI strategy"]
