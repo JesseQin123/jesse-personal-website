@@ -5,7 +5,7 @@ const AboutSection = () => {
     {
       year: "2012",
       title: "PhD Research Begins",
-      description: "Started doctoral research in machine learning and natural language processing at a top CS program.",
+      description: "Started doctoral research in machine learning and natural language processing at Rutgers University's Electrical and Computer Engineering program.",
       icon: GraduationCap,
     },
     {
@@ -24,6 +24,12 @@ const AboutSection = () => {
       year: "2020",
       title: "AI Advisory Practice",
       description: "Launched independent consulting practice, helping enterprises navigate the rapidly evolving AI landscape.",
+      icon: Briefcase,
+    },
+    {
+      year: "2026",
+      title: "AI Engineer at Obin AI",
+      description: "Joined Obin AI full-time in December 2026 in New York, building AI agents for financial institutions.",
       icon: Briefcase,
     },
   ];
