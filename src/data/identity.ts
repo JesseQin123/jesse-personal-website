@@ -30,6 +30,7 @@ export const identity = {
 export const organizations = {
   lab: { name: "Solo Unicorn Lab", url: "https://www.solounicorn.club/", role: "Founder" },
   club: { name: "Solo Unicorn Club", url: "https://www.solounicorn.club/", role: "Founder" },
+  employment: { name: "Obin AI", role: "AI Engineer", period: "Dec 2026–Present", summary: "Building AI agents for financial institutions." },
   previous: { name: "Kamiwaza", url: "https://www.kamiwaza.ai/", role: "Senior Member of Technical Staff", period: "2025–2026" },
 } as const;
 
