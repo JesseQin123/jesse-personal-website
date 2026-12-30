@@ -64,8 +64,8 @@ function AboutDrawer({ open, onOpenChange }: { open: boolean; onOpenChange: (ope
           <SheetPrimitive.Description asChild>
             <div className="mt-10 space-y-6 text-[17px] leading-[1.6] text-[#5B5864]">
               <p>
-                I build at the intersection of enterprise AI, machine-readable knowledge, and the way people
-                and agents make decisions together.
+                I’m an AI Engineer at Obin AI in New York, building AI agents for financial institutions.
+                I’m also the founder of Solo Unicorn Lab, where I build context systems for people and AI agents.
               </p>
               <p>
                 My path runs from distributed systems and knowledge discovery through ontology, enterprise AI
