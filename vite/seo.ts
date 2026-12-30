@@ -76,6 +76,7 @@ function structuredData() {
     alumniOf: education.map((school) => ({ "@type": "CollegeOrUniversity", name: school.name })),
     hasOccupation: [
       { "@type": "Occupation", name: `Founder, ${organizations.lab.name}` },
+      { "@type": "Occupation", name: `${organizations.employment.role}, ${organizations.employment.name} (${organizations.employment.period})` },
       { "@type": "Occupation", name: `${organizations.previous.role}, ${organizations.previous.name} (${organizations.previous.period})` },
     ],
     address: {
@@ -143,6 +144,7 @@ ${story.map((chapter) => `<h3>${esc(chapter.title)}</h3>\n<p>${esc(chapter.text)
 <h2 id="static-background">Background</h2>
 <ul>
 <li>${esc(organizations.lab.role)}, ${esc(organizations.lab.name)} (now)</li>
+<li>${esc(organizations.employment.role)}, ${esc(organizations.employment.name)} (${esc(organizations.employment.period)}): ${esc(organizations.employment.summary)}</li>
 <li>${esc(organizations.previous.role)}, ${esc(organizations.previous.name)} (${esc(organizations.previous.period)})</li>
 ${education.map((school) => `<li>${esc(school.credential)}, ${esc(school.name)} (${esc(school.period)})</li>`).join("\n")}
 </ul>
@@ -175,6 +177,7 @@ function llmsTxt(full: boolean, usage: UsageSummary | null) {
     "",
     `- ${organizations.lab.role}, [${organizations.lab.name}](${organizations.lab.url}), ${identity.location.locality}`,
     `- ${organizations.club.role}, [${organizations.club.name}](${organizations.club.url}), a founder community in New York`,
+    `- ${organizations.employment.role}, ${organizations.employment.name} (${organizations.employment.period}): ${organizations.employment.summary}`,
     "",
     "## Profiles",
     "",

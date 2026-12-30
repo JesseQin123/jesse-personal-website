@@ -19,7 +19,7 @@ const HomeClosing = () => (
         Building context systems for people and AI agents
       </h2>
       <p className="mt-6 text-[17px] leading-[1.6] text-[#5B5864]">
-        I&apos;m the founder of Solo Unicorn Lab, based in New York. More projects will show up here as they ship.
+        I&apos;m the founder of Solo Unicorn Lab, based in New York, and an AI Engineer at Obin AI, building AI agents for financial institutions. More projects will show up here as they ship.
         Until then, find me on{" "}
         {links.map((link, i) => (
           <span key={link.label}>

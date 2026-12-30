@@ -1,4 +1,5 @@
 import { recruiterFacts } from "@/data/recruiter-profile";
+import { organizations } from "@/data/identity";
 
 export const HERO_FONT = "Newsreader";
 
@@ -22,6 +23,11 @@ export const aboutExperience = [
     period: "Now",
     organization: "Solo Unicorn Lab",
     role: "Founder",
+  },
+  {
+    period: "Dec 2026 – Now",
+    organization: organizations.employment.name,
+    role: organizations.employment.role,
   },
   {
     period: "2025 – 2026",
